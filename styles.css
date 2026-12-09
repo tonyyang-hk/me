@@ -5,3 +5,39 @@
 @media(max-width:700px){html{scroll-padding-top:15px}.site-shell{display:block;padding:0 22px}.sidebar{position:static;max-height:none;overflow:visible;display:grid;grid-template-columns:115px 1fr;column-gap:18px;align-items:start;padding:23px 0 20px;border-bottom:1px solid var(--line)}.site-brand{grid-column:1/-1;margin-bottom:17px;font-size:11px}.portrait-wrap{width:115px;grid-row:2/span 2;aspect-ratio:4/5}.identity{grid-column:2}.identity h1{font-size:23px;margin:2px 0 6px}.affiliation{font-size:12px;margin-bottom:8px}.sidebar-links{grid-column:2;padding-bottom:0;border:0;font-size:11.5px;gap:3px 12px}.sidebar-nav{grid-column:1/-1;display:flex;flex-direction:row;gap:9px 16px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:20px;padding-top:14px}.sidebar-nav a{font-size:12px;padding:2px 0}.main-content{padding:30px 0 0}.mobile-header{display:none}.section{padding:33px 0 36px}.section:first-of-type{padding-top:0}.welcome-title{font-size:35px}.section-about .lead{font-size:19px}.section-heading h2{font-size:27px}.research-list>div{padding:14px 0}.timeline-entry{grid-template-columns:105px 1fr;gap:12px}.grant-entry{grid-template-columns:82px 1fr;gap:12px}.teaching-group{grid-template-columns:1fr;gap:4px}.publication-item{grid-template-columns:43px 1fr}.pub-title{font-size:13.5px}footer{flex-wrap:wrap}}
 @media(max-width:390px){.site-shell{padding:0 16px}.sidebar{grid-template-columns:95px 1fr;gap:10px 13px}.portrait-wrap{width:95px}.identity h1{font-size:21px}.sidebar-links{gap:1px 8px}.sidebar-nav{gap:8px 12px}.timeline-entry{grid-template-columns:1fr;gap:3px}.grant-entry{grid-template-columns:1fr;gap:3px}.pub-year{font-size:11px}.publication-item{grid-template-columns:35px 1fr}.welcome-title{font-size:32px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* 2026-12 update: academic leadership, semester-level teaching, full reviewing list, RA recruitment. */
+.leadership-role{font-size:12px;font-weight:700;line-height:1.45;color:#324d5d;margin:6px 0 4px}
+.leadership-role span{display:block;color:var(--muted);font-weight:500;font-size:11.5px}
+.leadership-note{border-left:3px solid var(--accent);background:#f6f9fa;padding:17px 20px;margin:25px 0 0}
+.leadership-note p{margin:0!important;line-height:1.55!important}
+.leadership-eyebrow,.ra-eyebrow{color:var(--accent)!important;font-size:10.5px!important;font-weight:800!important;letter-spacing:.13em;margin:0 0 7px!important}
+.leadership-title{font-family:var(--serif);font-size:18px!important;color:var(--ink)!important;font-weight:700;margin:0 0 5px!important}
+.leadership-detail{font-size:13.5px!important;color:#314756!important;font-weight:600}
+.leadership-affiliation{font-size:12px!important;color:var(--muted)!important;margin-top:5px!important}
+.research-methods{margin:22px 0 0;padding:13px 16px;background:#f7f9fa;border-left:2px solid #cadbe3;font-size:12.5px;line-height:1.75;color:#56646c}
+.research-methods strong{color:#314756}
+.term-block{border-top:1px solid var(--line);padding:17px 0 12px}
+.term-block h3{font-size:13px;font-weight:750;color:var(--accent);margin:0 0 11px}
+.course-list{display:flex;flex-direction:column;gap:0}
+.course-row{display:grid;grid-template-columns:75px minmax(0,1fr) 90px;gap:13px;align-items:baseline;padding:7px 0;border-top:1px solid #f1f3f5}
+.course-row:first-child{border-top:0}
+.course-code{font-size:12px;font-weight:750;color:#38576a;white-space:nowrap}
+.course-name{font-size:13.5px;line-height:1.55;color:#344550}
+.course-level{font-size:11.5px;color:var(--muted);text-align:right}
+.subsection-heading{font-size:12px;font-weight:800;color:var(--accent);margin:19px 0 8px}
+.reviewer-list{list-style:disc;margin:0;padding-left:19px;columns:2;column-gap:30px}
+.reviewer-list li{break-inside:avoid;font-size:12.5px;line-height:1.6;padding:3px 0;color:#455761}
+.service-note{font-size:12.5px!important;color:var(--muted)!important;margin:15px 0 0!important}
+.ra-opportunity{margin-top:31px;border-top:1px solid var(--line);padding:23px 0 0}
+.ra-opportunity h3{font-family:var(--serif);font-size:23px;font-weight:650;letter-spacing:-.02em;margin:0 0 11px}
+.ra-opportunity p{font-size:13.5px;line-height:1.75;color:#465762;margin:0 0 13px}
+.ra-project{padding:12px 16px;background:#f6f9fa;border-left:2px solid #adc9d5}
+.ra-subhead{font-size:12.5px!important;color:var(--ink)!important;font-weight:800;margin:16px 0 6px!important}
+.ra-requirements{margin:0 0 16px;padding-left:19px}
+.ra-requirements li{font-size:13px;line-height:1.7;padding:3px 0;color:#465762}
+.ra-apply{border-top:1px solid var(--line);padding-top:14px;margin-top:12px!important}
+.ra-apply a{font-weight:700;overflow-wrap:anywhere}
+@media(max-width:980px){.course-row{grid-template-columns:74px minmax(0,1fr);gap:5px 11px}.course-level{grid-column:2;text-align:left}}
+@media(max-width:700px){.reviewer-list{columns:1}.leadership-note{padding:14px 15px}.ra-opportunity h3{font-size:21px}}
+@media(max-width:390px){.course-row{grid-template-columns:1fr;gap:2px}.course-level{grid-column:1}}
